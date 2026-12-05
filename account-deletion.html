@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your Lifestyle account — The Lifestyle</title>
+<meta name="description" content="Request deletion of your Lifestyle account and its data from the web, without needing the app.">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;border-top:6px solid #7c3aed;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:#1a1a1a;background:#ffffff}
+  main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+  h1{font-size:1.9rem;line-height:1.25;margin:.5em 0 .2em}
+  h2{font-size:1.3rem;margin:1.8em 0 .4em;border-top:1px solid #ddd;padding-top:1em}
+  p,li{font-size:1rem}
+  ul,ol{padding-left:1.4em}
+  .draft{background:#fff3cd;border:1px solid #d9a400;padding:12px 14px;border-radius:6px;margin:16px 0}
+  .draft strong{display:block;margin-bottom:4px}
+  .meta{color:#555;font-size:.95rem}
+  .open{color:#8a6d00;font-weight:600}
+  footer{margin-top:3em;border-top:1px solid #ddd;padding-top:1em;color:#555;font-size:.9rem}
+  a{color:#7c3aed}
+  @media (prefers-color-scheme: dark){body{background:#121212;color:#e8e8e8}h2{border-color:#444}.draft{background:#332e00;border-color:#8a6d00;color:#ffe9a8}a{color:#d8b4fe}.meta,footer{color:#aaa}}
+</style>
+</head>
+<body>
+<main>
+<h1>Delete your Lifestyle account</h1>
+<p class="meta">Host: the-lifestyle.co.uk</p>
+<div class="draft" role="note">
+<strong>DRAFT — pending a lawyer&rsquo;s review. Do not treat this as legal advice or as a compliance claim.</strong>
+This page is a draft based on <em>account-deletion-page-draft.md</em> (5 December 2026). The web deletion route described below does not work yet: it needs a real mailbox, an identity-verification step and a person to action requests, none of which exists yet. Do not publish this page as if the web route works, and do not enter its URL in a store listing, until every item marked [OPEN] is resolved. Remove this notice only after a lawyer&rsquo;s review.
+</div>
+
+<h2>How to delete your account</h2>
+<p>The fastest way to delete your account is inside the app: go to your account settings and choose Delete account. Deletion in the app is immediate and does not need this page.</p>
+<p>If you cannot use the app — for example you have uninstalled it, or you cannot sign in — you can ask us to delete your account from this page instead.</p>
+<p><strong>To request deletion from the web, email <span class="open">[privacy/support mailbox — Alex to fill. Do not invent an address.]</span> with:</strong></p>
+<ol>
+<li>The email address you used for your Lifestyle account.</li>
+<li>Your display name in the app, if you remember it.</li>
+<li>The words &ldquo;Please delete my account&rdquo;.</li>
+</ol>
+<p>We will reply to that email address to confirm the request. We may ask you to confirm your identity before we delete anything, so that nobody else can delete your account. <span class="open">[OPEN — lawyer/operations to settle the identity-verification step for web requests. No process exists in the repo today.]</span></p>
+
+<h2>What happens when your account is deleted</h2>
+<ul>
+<li>Your account, profile, identities you solely own, messages, photos, verification selfie and STI documents are deleted.</li>
+<li>Content you shared in a shared identity (for example a couple or community identity) may survive your departure, because other members still own that shared content. Ownership of surviving shared content is transferred where possible. The privacy policy explains this in full.</li>
+<li>Deletion is resumable, not instant across every system: if it is interrupted, it can be picked up and finished rather than leaving your account half-deleted. If a deletion fails, we will retry it — tell us if your account is still there after you asked for it to be deleted.</li>
+<li>Reports you made, and moderation records about your account, may be kept for a limited time so we can evidence moderation decisions and handle appeals. <span class="open">[OPEN — lawyer to settle the period and state it here and in the privacy policy. No retention period exists in the repo.]</span></li>
+<li>Deleted data may remain in database backups until those backups expire (daily backups, kept 7 days on the current plan). Storage objects (photos, images, documents) are not included in database backups. <span class="open">[OPEN — lawyer to confirm the backup-retention wording.]</span></li>
+</ul>
+<p>A deletion request for an account under a safeguarding investigation must not destroy evidence. How that legal hold interacts with deletion is for the lawyer to settle.</p>
+
+<h2>How long it takes</h2>
+<p><span class="open">[OPEN — no deletion timescale is stated in the repo. Lawyer/operations to settle and state a timescale here. Do not invent one.]</span> In-app deletion runs when you confirm it in the app. A web request is handled by a person — state the response timescale once it is decided.</p>
+
+<h2>If you change your mind</h2>
+<p><span class="open">[OPEN — is there a grace period after a deletion request during which it can be cancelled, or is deletion immediate and final? No grace period exists in the repo. Lawyer/operations to decide and state it here.]</span></p>
+
+<h2>Contact</h2>
+<p>If you have a question about deletion, or your account is still there after you asked for it to be deleted, contact <span class="open">[privacy/support mailbox — Alex to fill. Do not invent an address.]</span></p>
+
+<footer>
+<p>The Lifestyle — Delete your Lifestyle account (DRAFT, 5 December 2026). Source: <code>account-deletion-page-draft.md</code>. See also: <a href="/privacy.html">Privacy Policy</a>.</p>
+<p>In-app deletion already exists and was verified end-to-end on production with disposable accounts on 4–5 December 2026 (<code>delete-account</code> returned 200 <code>{"ok":true}</code>; the account was verified gone from <code>auth.users</code>, identities, sessions, storage and app tables). The web route is the missing half. This page makes no claim of legal compliance. It is a draft pending a lawyer&rsquo;s review.</p>
+</footer>
+</main>
+</body>
+</html>
